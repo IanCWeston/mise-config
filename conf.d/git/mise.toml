@@ -3,3 +3,5 @@
 [tools]
 github-cli = "latest"
 lazygit = "latest"
+"github:agavra/tuicr" = "latest"
+"aqua:max-sixty/worktrunk" = "latest"
