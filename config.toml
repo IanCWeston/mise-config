@@ -10,6 +10,27 @@ env_file = ".env"
 # Avoid silently installing heavyweight tools merely because a config is active.
 auto_install_disable_tools = ["node", "k9s"]
 
+# Set by `mise activate` in interactive zsh and bash. Shims mode does not set them.
+[shell_alias]
+l = "eza"
+ll = "eza -la"
+tree = "eza --icons --tree"
+lg = "lazygit"
+gl = "glab"
+cls = "clear"
+v = "nvim"
+t = "tmux"
+f = "fzf | xargs nvim"
+wm = "workmux"
+
+# Kubernetes
+k = "kubectl"
+kcx = "kubectx"
+kns = "kubens"
+
+# Docker
+d = "sudo docker"
+
 [bootstrap.packages]
 # Base packages only; versioned tools are managed by [tools] and conf.d.
 # mise applies entries only when their package manager is available.
